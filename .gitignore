@@ -1,0 +1,33 @@
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local database
+db.sqlite3
+db.sqlite3-journal
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Collected static files
+staticfiles/
